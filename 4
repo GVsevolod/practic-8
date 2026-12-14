@@ -1,0 +1,9 @@
+m = int(input()) # начальная популяция   
+p = int(input()) # процент прироста за день
+n = int(input()) # число в день
+
+population = m # размер популяции в текущий день
+
+for day in range(1, n + 1):
+    print(day, population) # день и размер популяции
+    population = round(population * (1 + p / 100)) # прирост на следующий день
