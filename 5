@@ -1,0 +1,17 @@
+n = int(input()) # количество чисел
+
+first = int(input()) # ввод первого числа на максимум
+second = int(input()) # ввод второго числа на максимум
+if second > first: # упорядочиваем пару
+    first, second = second, first
+
+for _ in range(n - 2): #
+    number = int(input())
+    if number > first: # новое максимальное
+        second = first # старый максимум становится вторым
+        first = number
+    elif number > second: # число между 1 и 2
+        second = number
+
+print(first) # наибольшее
+print(second) # второе по величине
